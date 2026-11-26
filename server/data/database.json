@@ -1,0 +1,189 @@
+{
+  "stages": [
+    {
+      "id": "source",
+      "name": "Water Source (Reservoir)",
+      "location": "Chembarambakkam Lake Intake Station",
+      "type": "Raw Surface Water",
+      "status": "Normal",
+      "sensors": {
+        "turbidity": 2.3,
+        "tds": 214,
+        "ph": 7.4,
+        "temperature": 27.1,
+        "flowRate": 1384,
+        "pressure": 1.8
+      },
+      "lastUpdated": "2026-11-26T16:53:48.772Z",
+      "isRealHardware": false
+    },
+    {
+      "id": "treatment",
+      "name": "Water Treatment Plant (WTP)",
+      "location": "Central Rapid Sand Filtration & Disinfection Plant",
+      "type": "Clariflocculation + Rapid Sand + Chlorination",
+      "status": "Optimal",
+      "sensors": {
+        "turbidity": 0.9,
+        "tds": 226,
+        "ph": 7.3,
+        "temperature": 26.5,
+        "flowRate": 1401,
+        "pressure": 3.8
+      },
+      "lastUpdated": "2026-11-26T16:53:48.772Z",
+      "isRealHardware": false
+    },
+    {
+      "id": "pipeline",
+      "name": "Distribution Pipeline (Transmission Line)",
+      "location": "District Metered Area DMA-04 Trunk Main (700mm DI Pipe)",
+      "type": "Pressurised Underground Pipeline",
+      "status": "Normal",
+      "sensors": {
+        "turbidity": 5,
+        "tds": 312,
+        "ph": 7.2,
+        "temperature": 26.6,
+        "flowRate": 1846,
+        "pressure": 1
+      },
+      "lastUpdated": "2026-11-26T16:53:48.772Z",
+      "isRealHardware": false
+    },
+    {
+      "id": "household",
+      "name": "Household Endpoint (Consumer Tap)",
+      "location": "Ward 14 / Anna Nagar West Residential Cluster",
+      "type": "End-user Delivery Node",
+      "status": "Normal",
+      "sensors": {
+        "turbidity": 8.4,
+        "tds": 419,
+        "ph": 7,
+        "temperature": 27.3,
+        "flowRate": 8.4,
+        "pressure": 0.7
+      },
+      "lastUpdated": "2026-11-26T16:53:48.772Z",
+      "isRealHardware": false
+    }
+  ],
+  "simulationScenario": "pipeline_leak",
+  "rainfallHistory": [
+    {
+      "date": "Day -6",
+      "rainfall_mm": 2,
+      "turbidity_source_ntu": 2.1,
+      "turbidity_tap_ntu": 0.7
+    },
+    {
+      "date": "Day -5",
+      "rainfall_mm": 5.5,
+      "turbidity_source_ntu": 2.3,
+      "turbidity_tap_ntu": 0.8
+    },
+    {
+      "date": "Day -4",
+      "rainfall_mm": 12,
+      "turbidity_source_ntu": 3.8,
+      "turbidity_tap_ntu": 0.9
+    },
+    {
+      "date": "Day -3",
+      "rainfall_mm": 48.5,
+      "turbidity_source_ntu": 24.5,
+      "turbidity_tap_ntu": 1.8
+    },
+    {
+      "date": "Day -2",
+      "rainfall_mm": 62,
+      "turbidity_source_ntu": 38.2,
+      "turbidity_tap_ntu": 2.4
+    },
+    {
+      "date": "Day -1",
+      "rainfall_mm": 18,
+      "turbidity_source_ntu": 15,
+      "turbidity_tap_ntu": 1.2
+    },
+    {
+      "date": "Today",
+      "rainfall_mm": 4,
+      "turbidity_source_ntu": 2.4,
+      "turbidity_tap_ntu": 1.1
+    }
+  ],
+  "complaints": [
+    {
+      "id": "NEER-2026-8397",
+      "area": "Ward 14, Anna Nagar West",
+      "category": "Discoloured Water",
+      "description": "Water appeared brown with low pressure this morning.",
+      "language": "en",
+      "contact": "Citizen User",
+      "status": "Submitted",
+      "priority": "Medium",
+      "assignedTeam": "Unassigned",
+      "createdAt": "2026-11-26T13:58:46.173Z",
+      "updatedAt": "2026-11-26T13:58:46.173Z"
+    },
+    {
+      "id": "NEER-2026-1042",
+      "area": "Anna Nagar West, 4th Avenue",
+      "category": "Discoloured Water",
+      "description": "Water has a slight reddish-brown sediment tint since morning. Smells like rusted iron.",
+      "language": "Tamil",
+      "contact": "98401XXXXX",
+      "status": "Assigned",
+      "priority": "High",
+      "createdAt": "2026-11-26T08:50:24.215Z",
+      "updatedAt": "2026-11-26T11:50:24.215Z",
+      "assignedTeam": "DMA-04 Rapid Inspection Unit"
+    },
+    {
+      "id": "NEER-2026-1039",
+      "area": "Mogappair East, Block 7",
+      "category": "Low Water Pressure",
+      "description": "Water pressure dropped significantly on 2nd floor taps. Barely a trickle.",
+      "language": "English",
+      "contact": "97890XXXXX",
+      "status": "Under Review",
+      "priority": "Medium",
+      "createdAt": "2026-11-26T01:50:24.215Z",
+      "updatedAt": "2026-11-26T03:50:24.215Z",
+      "assignedTeam": "Unassigned"
+    },
+    {
+      "id": "NEER-2026-1035",
+      "area": "Ambattur Industrial Fringe",
+      "category": "Unusual Smell",
+      "description": "Strong chlorine odour reported by residents near overhead tank.",
+      "language": "Tanglish",
+      "contact": "94441XXXXX",
+      "status": "Resolved",
+      "priority": "High",
+      "createdAt": "2026-11-25T07:50:24.215Z",
+      "updatedAt": "2026-11-26T09:50:24.215Z",
+      "assignedTeam": "Chlorination Calibration Squad"
+    }
+  ],
+  "hardwareDevices": [
+    {
+      "deviceId": "ESP32-NODE-001",
+      "location": "Ward 14 Flow & Pressure Meter",
+      "status": "Online",
+      "firmware": "NEER-v1.4-ESP32-IDF",
+      "ip": "192.168.1.145",
+      "lastHeartbeat": "2026-11-26T13:50:24.215Z"
+    },
+    {
+      "deviceId": "ESP32-NODE-002",
+      "location": "WTP Chlorination Monitoring Node",
+      "status": "Online",
+      "firmware": "NEER-v1.4-ESP32-IDF",
+      "ip": "192.168.1.146",
+      "lastHeartbeat": "2026-11-26T13:50:24.215Z"
+    }
+  ]
+}
